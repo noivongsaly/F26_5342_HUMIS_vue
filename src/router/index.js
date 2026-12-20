@@ -11,6 +11,8 @@ import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
 import UndergraduateStudents from "@/views/undergraduate-students/UndergraduateStudents.vue";
 import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vue";
 import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
+import UndergraduateScholarships from "@/views/undergraduate-students/UndergraduateScholarships.vue";
+import UndergraduateStudentsMain from "@/views/undergraduate-students/UndergraduateStudentsMain.vue";
 
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
@@ -46,9 +48,19 @@ const router = createRouter({
             component: UndergraduateStudents,
             children: [
                 {
+                    path: 'undergraduate-students-main',
+                    name: 'undergraduate-students-main',
+                    component: UndergraduateStudentsMain,
+                },
+                {
                     path: 'undergraduate-advising',
                     name: 'undergraduate-advising',
                     component: UndergraduateAdvising,
+                },
+                {
+                    path: 'undergraduate-scholarships',
+                    name: 'undergraduate-scholarships',
+                    component: UndergraduateScholarships,
                 }
             ],
             meta: {

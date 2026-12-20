@@ -5,9 +5,10 @@
 <template>
   <section class="undergraduate-nav">
     <div class="links">
-      <a href="#">Advising</a>
+      <router-link :to="{ name: 'undergraduate-students-main' } "></router-link>
+      <router-link :to="{ name: 'undergraduate-advising' } ">Advising</router-link>
       <a href="#">Requirements</a>
-      <a href="#">Scholarships</a>
+      <router-link :to="{ name: 'undergraduate-scholarships' } ">Scholarships</router-link>
     </div>
   </section>
 

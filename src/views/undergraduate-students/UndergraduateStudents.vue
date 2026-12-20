@@ -3,13 +3,13 @@ import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vue";
 import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
-
+import UndergraduateScholarships from "@/views/undergraduate-students/UndergraduateScholarships.vue";
 
 </script>
 
 <template>
   <InnerLayout>
-    <h1>UNDERGRADUATE STUDENTS</h1>
+    <h1>Undergraduate Students</h1>
 
     <TwoColumnLayout>
       <template #left-top>
@@ -17,11 +17,10 @@ import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateA
       </template>
 
       <template #left-bottom>
-        bottom of left side
+        <UndergraduateNv/>
       </template>
 
       <template #right-side>
-        this is a different content
         <router-view/>
       </template>
     </TwoColumnLayout>
