@@ -10,6 +10,7 @@ import NewFaculty from "@/views/faculty-and-staff/NewFaculty.vue";
 import FacultyDetails from "@/views/faculty-and-staff/FacultyDetails.vue";
 import UndergraduateStudents from "@/views/undergraduate-students/UndergraduateStudents.vue";
 import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vue";
+import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
 
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
@@ -43,6 +44,13 @@ const router = createRouter({
             path: '/undergraduate-students',
             name: 'undergraduate-students',
             component: UndergraduateStudents,
+            children: [
+                {
+                    path: 'undergraduate-advising',
+                    name: 'undergraduate-advising',
+                    component: UndergraduateAdvising,
+                }
+            ],
             meta: {
                 prettyName: 'Undergraduate Students',
             }

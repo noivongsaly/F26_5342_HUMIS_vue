@@ -2,6 +2,9 @@
 import InnerLayout from "@/views/layouts/inner-layout.vue";
 import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vue";
+import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
+
+
 </script>
 
 <template>
@@ -17,10 +20,12 @@ import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vu
         bottom of left side
       </template>
 
-      <template #right>
-        right side content
+      <template #right-side>
+        this is a different content
+        <router-view/>
       </template>
     </TwoColumnLayout>
+
   </InnerLayout>
 </template>
 
