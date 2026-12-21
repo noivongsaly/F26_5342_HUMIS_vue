@@ -4,6 +4,7 @@ import TwoColumnLayout from "@/views/layouts/TwoColumnLayout.vue";
 import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vue";
 import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
 import UndergraduateScholarships from "@/views/undergraduate-students/UndergraduateScholarships.vue";
+import UndergraduateStudentsMain from "@/views/undergraduate-students/UndergraduateStudentsMain.vue";
 
 </script>
 

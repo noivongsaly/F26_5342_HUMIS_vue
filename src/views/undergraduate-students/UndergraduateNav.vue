@@ -5,10 +5,13 @@
 <template>
   <section class="undergraduate-nav">
     <div class="links">
-      <router-link :to="{ name: 'undergraduate-students-main' } "></router-link>
       <router-link :to="{ name: 'undergraduate-advising' } ">Advising</router-link>
-      <a href="#">Requirements</a>
+      <router-link :to="{ name: 'undergraduate-requirements' } ">Requirements</router-link>
       <router-link :to="{ name: 'undergraduate-scholarships' } ">Scholarships</router-link>
+      <router-link :to="{ name: 'undergraduate-graduation' } ">Graduation</router-link>
+      <router-link :to="{ name: 'undergraduate-handbook' } ">Handbook</router-link>
+      <router-link :to="{ name: 'undergraduate-SAC' } ">Student Advisory Committee</router-link>
+      <router-link :to="{ name: 'undergraduate-PAT' } ">Phi Alpha Theta</router-link>
     </div>
   </section>
 
@@ -20,7 +23,7 @@ section.undergraduate-nav {
     display: flex;
     flex-direction: column;
     font-size: 0.75rem;
-    gap: 4px;
+    gap: 6px;
 
     a {
       color: var(--black);

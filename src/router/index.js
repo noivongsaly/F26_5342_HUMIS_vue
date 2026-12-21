@@ -13,6 +13,11 @@ import UndergraduateNav from "@/views/undergraduate-students/UndergraduateNav.vu
 import UndergraduateAdvising from "@/views/undergraduate-students/UndergraduateAdvising.vue";
 import UndergraduateScholarships from "@/views/undergraduate-students/UndergraduateScholarships.vue";
 import UndergraduateStudentsMain from "@/views/undergraduate-students/UndergraduateStudentsMain.vue";
+import UndergraduateRequirements from "@/views/undergraduate-students/UndergraduateRequirements.vue";
+import UndergraduateGraduation from "@/views/undergraduate-students/UndergraduateGraduation.vue";
+import UndergraduateHandbook from "@/views/undergraduate-students/UndergraduateHandbook.vue";
+import UndergraduateSAC from "@/views/undergraduate-students/UndergraduateSAC.vue";
+import UndergraduatePAT from "@/views/undergraduate-students/UndergraduatePAT.vue";
 
 const router = createRouter({
     history: createWebHistory(import.meta.env.BASE_URL),
@@ -46,6 +51,8 @@ const router = createRouter({
             path: '/undergraduate-students',
             name: 'undergraduate-students',
             component: UndergraduateStudents,
+            redirect: { name: 'undergraduate-students-main' },
+
             children: [
                 {
                     path: 'undergraduate-students-main',
@@ -61,6 +68,31 @@ const router = createRouter({
                     path: 'undergraduate-scholarships',
                     name: 'undergraduate-scholarships',
                     component: UndergraduateScholarships,
+                },
+                {
+                    path: 'undergraduate-requirements',
+                    name: 'undergraduate-requirements',
+                    component: UndergraduateRequirements,
+                },
+                {
+                    path: 'undergraduate-graduation',
+                    name: 'undergraduate-graduation',
+                    component: UndergraduateGraduation,
+                },
+                {
+                    path: 'undergraduate-handbook',
+                    name: 'undergraduate-handbook',
+                    component: UndergraduateHandbook,
+                },
+                {
+                    path: 'undergraduate-SAC',
+                    name: 'undergraduate-SAC',
+                    component: UndergraduateSAC,
+                },
+                {
+                    path: 'undergraduate-PAT',
+                    name: 'undergraduate-PAT',
+                    component: UndergraduatePAT,
                 }
             ],
             meta: {
